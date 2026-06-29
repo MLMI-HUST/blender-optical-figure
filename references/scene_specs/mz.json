@@ -1,0 +1,535 @@
+{
+ "components": [
+  {
+   "id": "laser",
+   "role": "laser",
+   "transform": {
+    "loc": [
+     -22,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "laser.exit"
+   ]
+  },
+  {
+   "id": "bs1",
+   "role": "beam_splitter",
+   "transform": {
+    "loc": [
+     -10,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "bs1.negX",
+    "bs1.coat",
+    "bs1.posX",
+    "bs1.posY"
+   ]
+  },
+  {
+   "id": "lens_b",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     -3,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "lens_b.in",
+    "lens_b.out"
+   ]
+  },
+  {
+   "id": "prism",
+   "role": "prism",
+   "transform": {
+    "loc": [
+     5,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "prism.entry",
+    "prism.exit"
+   ]
+  },
+  {
+   "id": "bs2",
+   "role": "beam_splitter",
+   "transform": {
+    "loc": [
+     14,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "bs2.negX",
+    "bs2.coat",
+    "bs2.posX",
+    "bs2.posY"
+   ]
+  },
+  {
+   "id": "detI",
+   "role": "detector",
+   "transform": {
+    "loc": [
+     22,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "detI.in"
+   ]
+  },
+  {
+   "id": "lens_u1",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     -10,
+     6,
+     2
+    ]
+   },
+   "anchors": [
+    "lens_u1.in",
+    "lens_u1.out"
+   ]
+  },
+  {
+   "id": "m_tl",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -10,
+     12,
+     2
+    ]
+   },
+   "anchors": [
+    "m_tl.surf"
+   ]
+  },
+  {
+   "id": "lens_u2",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     2,
+     12,
+     2
+    ]
+   },
+   "anchors": [
+    "lens_u2.in",
+    "lens_u2.out"
+   ]
+  },
+  {
+   "id": "m_tr",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     14,
+     12,
+     2
+    ]
+   },
+   "anchors": [
+    "m_tr.surf"
+   ]
+  },
+  {
+   "id": "m_br",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     14,
+     -7,
+     2
+    ]
+   },
+   "anchors": [
+    "m_br.surf"
+   ]
+  },
+  {
+   "id": "det2",
+   "role": "detector",
+   "transform": {
+    "loc": [
+     21,
+     -7,
+     2
+    ]
+   },
+   "anchors": [
+    "det2.in"
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "laser.exit",
+   "component_id": "laser",
+   "role": "exit_port",
+   "position": [
+    -19,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "bs1.negX",
+   "component_id": "bs1",
+   "role": "input_port",
+   "position": [
+    -11.5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "bs1.coat",
+   "component_id": "bs1",
+   "role": "coating_plane",
+   "position": [
+    -10,
+    0,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0
+   ]
+  },
+  {
+   "id": "bs1.posX",
+   "component_id": "bs1",
+   "role": "output_port",
+   "position": [
+    -8.5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "bs1.posY",
+   "component_id": "bs1",
+   "role": "output_port",
+   "position": [
+    -10,
+    1.5,
+    2
+   ]
+  },
+  {
+   "id": "lens_b.in",
+   "component_id": "lens_b",
+   "role": "entry_surface",
+   "position": [
+    -3.6,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "lens_b.out",
+   "component_id": "lens_b",
+   "role": "exit_surface",
+   "position": [
+    -2.4,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "prism.entry",
+   "component_id": "prism",
+   "role": "entry_face",
+   "position": [
+    4,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "prism.exit",
+   "component_id": "prism",
+   "role": "exit_face",
+   "position": [
+    6,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "bs2.negX",
+   "component_id": "bs2",
+   "role": "input_port",
+   "position": [
+    12.5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "bs2.coat",
+   "component_id": "bs2",
+   "role": "coating_plane",
+   "position": [
+    14,
+    0,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0
+   ]
+  },
+  {
+   "id": "bs2.posX",
+   "component_id": "bs2",
+   "role": "output_port",
+   "position": [
+    15.5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "bs2.posY",
+   "component_id": "bs2",
+   "role": "input_port",
+   "position": [
+    14,
+    1.5,
+    2
+   ]
+  },
+  {
+   "id": "detI.in",
+   "component_id": "detI",
+   "role": "input_port",
+   "position": [
+    20.5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "lens_u1.in",
+   "component_id": "lens_u1",
+   "role": "entry_surface",
+   "position": [
+    -10,
+    5.4,
+    2
+   ]
+  },
+  {
+   "id": "lens_u1.out",
+   "component_id": "lens_u1",
+   "role": "exit_surface",
+   "position": [
+    -10,
+    6.6,
+    2
+   ]
+  },
+  {
+   "id": "m_tl.surf",
+   "component_id": "m_tl",
+   "role": "mirror_surface",
+   "position": [
+    -10,
+    12,
+    2
+   ],
+   "normal": [
+    0.707,
+    -0.707,
+    0
+   ]
+  },
+  {
+   "id": "lens_u2.in",
+   "component_id": "lens_u2",
+   "role": "entry_surface",
+   "position": [
+    1.4,
+    12,
+    2
+   ]
+  },
+  {
+   "id": "lens_u2.out",
+   "component_id": "lens_u2",
+   "role": "exit_surface",
+   "position": [
+    2.6,
+    12,
+    2
+   ]
+  },
+  {
+   "id": "m_tr.surf",
+   "component_id": "m_tr",
+   "role": "mirror_surface",
+   "position": [
+    14,
+    12,
+    2
+   ],
+   "normal": [
+    -0.707,
+    -0.707,
+    0
+   ]
+  },
+  {
+   "id": "m_br.surf",
+   "component_id": "m_br",
+   "role": "mirror_surface",
+   "position": [
+    14,
+    -7,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0
+   ]
+  },
+  {
+   "id": "det2.in",
+   "component_id": "det2",
+   "role": "input_port",
+   "position": [
+    19.5,
+    -7,
+    2
+   ]
+  }
+ ],
+ "beams": [
+  {
+   "id": "b_in",
+   "wavelength": 450,
+   "from_anchor": "laser.exit",
+   "to_anchor": "bs1.negX",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b_b1",
+   "wavelength": 450,
+   "from_anchor": "bs1.posX",
+   "to_anchor": "lens_b.in",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b_b2",
+   "wavelength": 450,
+   "from_anchor": "lens_b.out",
+   "to_anchor": "prism.entry",
+   "behavior": "relay"
+  },
+  {
+   "id": "b_b3",
+   "wavelength": 450,
+   "from_anchor": "prism.exit",
+   "to_anchor": "bs2.negX",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b_u1",
+   "wavelength": 450,
+   "from_anchor": "bs1.coat",
+   "to_anchor": "lens_u1.in",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b_u2",
+   "wavelength": 450,
+   "from_anchor": "lens_u1.out",
+   "to_anchor": "m_tl.surf",
+   "behavior": "relay"
+  },
+  {
+   "id": "b_u3",
+   "wavelength": 450,
+   "from_anchor": "m_tl.surf",
+   "to_anchor": "lens_u2.in",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b_u4",
+   "wavelength": 450,
+   "from_anchor": "lens_u2.out",
+   "to_anchor": "m_tr.surf",
+   "behavior": "relay"
+  },
+  {
+   "id": "b_u5",
+   "wavelength": 450,
+   "from_anchor": "m_tr.surf",
+   "to_anchor": "bs2.posY",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b_detI",
+   "wavelength": 450,
+   "from_anchor": "bs2.posX",
+   "to_anchor": "detI.in",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b_d2a",
+   "wavelength": 450,
+   "from_anchor": "bs2.coat",
+   "to_anchor": "m_br.surf",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b_d2b",
+   "wavelength": 450,
+   "from_anchor": "m_br.surf",
+   "to_anchor": "det2.in",
+   "behavior": "reflect"
+  }
+ ],
+ "paths": [
+  {
+   "id": "mz",
+   "segments": [
+    "b_in",
+    "b_b1",
+    "b_b2",
+    "b_b3",
+    "b_u1",
+    "b_u2",
+    "b_u3",
+    "b_u4",
+    "b_u5",
+    "b_detI",
+    "b_d2a",
+    "b_d2b"
+   ],
+   "physical_notes": "450 nm Mach-Zehnder: BS1 splits to a bottom arm (lens+prism) and an upper loop (lens + 2 fold mirrors); recombined at BS2 to Detector I (transmit) and Detector (reflected down via a mirror)."
+  }
+ ]
+}

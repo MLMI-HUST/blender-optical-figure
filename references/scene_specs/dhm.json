@@ -1,0 +1,712 @@
+{
+ "components": [
+  {
+   "id": "laser",
+   "role": "laser",
+   "transform": {
+    "loc": [
+     -22,
+     4,
+     2
+    ]
+   },
+   "anchors": [
+    "laser.exit"
+   ]
+  },
+  {
+   "id": "bs1",
+   "role": "beam_splitter",
+   "transform": {
+    "loc": [
+     -14,
+     4,
+     2
+    ]
+   },
+   "anchors": [
+    "bs1.in",
+    "bs1.coat",
+    "bs1.out"
+   ]
+  },
+  {
+   "id": "mirror2",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -6,
+     4,
+     2
+    ]
+   },
+   "anchors": [
+    "mirror2.surf"
+   ]
+  },
+  {
+   "id": "mirror1",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -6,
+     16,
+     2
+    ]
+   },
+   "anchors": [
+    "mirror1.surf"
+   ]
+  },
+  {
+   "id": "galvo",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     10,
+     16,
+     2
+    ]
+   },
+   "anchors": [
+    "galvo.surf"
+   ]
+  },
+  {
+   "id": "lens1",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     10,
+     11,
+     2
+    ]
+   },
+   "anchors": [
+    "lens1.in",
+    "lens1.out"
+   ]
+  },
+  {
+   "id": "cond_in",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     10,
+     7,
+     2
+    ]
+   },
+   "anchors": [
+    "cond_in.in",
+    "cond_in.out"
+   ]
+  },
+  {
+   "id": "sample",
+   "role": "sample",
+   "transform": {
+    "loc": [
+     10,
+     4,
+     2
+    ]
+   },
+   "anchors": [
+    "sample.surf"
+   ]
+  },
+  {
+   "id": "cond_out",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     10,
+     1,
+     2
+    ]
+   },
+   "anchors": [
+    "cond_out.in",
+    "cond_out.out"
+   ]
+  },
+  {
+   "id": "bs2",
+   "role": "beam_splitter",
+   "transform": {
+    "loc": [
+     10,
+     -6,
+     2
+    ]
+   },
+   "anchors": [
+    "bs2.top",
+    "bs2.coat",
+    "bs2.left",
+    "bs2.out"
+   ]
+  },
+  {
+   "id": "lens3",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     16,
+     -6,
+     2
+    ]
+   },
+   "anchors": [
+    "lens3.in",
+    "lens3.out"
+   ]
+  },
+  {
+   "id": "camera",
+   "role": "camera",
+   "transform": {
+    "loc": [
+     21,
+     -6,
+     2
+    ]
+   },
+   "anchors": [
+    "camera.in"
+   ]
+  },
+  {
+   "id": "mirror3",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -14,
+     -6,
+     2
+    ]
+   },
+   "anchors": [
+    "mirror3.surf"
+   ]
+  },
+  {
+   "id": "grating",
+   "role": "prism",
+   "transform": {
+    "loc": [
+     -8,
+     -6,
+     2
+    ]
+   },
+   "anchors": [
+    "grating.entry",
+    "grating.exit"
+   ]
+  },
+  {
+   "id": "lens2",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     -2,
+     -6,
+     2
+    ]
+   },
+   "anchors": [
+    "lens2.in",
+    "lens2.out"
+   ]
+  },
+  {
+   "id": "sf2",
+   "role": "filter",
+   "transform": {
+    "loc": [
+     3,
+     -6,
+     2
+    ]
+   },
+   "anchors": [
+    "sf2.in",
+    "sf2.out"
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "laser.exit",
+   "component_id": "laser",
+   "role": "exit_port",
+   "position": [
+    -19,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "bs1.in",
+   "component_id": "bs1",
+   "role": "input_port",
+   "position": [
+    -15.5,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "bs1.coat",
+   "component_id": "bs1",
+   "role": "coating_plane",
+   "position": [
+    -14,
+    4,
+    2
+   ],
+   "normal": [
+    -0.707,
+    -0.707,
+    0
+   ]
+  },
+  {
+   "id": "bs1.out",
+   "component_id": "bs1",
+   "role": "output_port",
+   "position": [
+    -12.5,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "mirror2.surf",
+   "component_id": "mirror2",
+   "role": "mirror_surface",
+   "position": [
+    -6,
+    4,
+    2
+   ],
+   "normal": [
+    -0.707,
+    0.707,
+    0
+   ]
+  },
+  {
+   "id": "mirror1.surf",
+   "component_id": "mirror1",
+   "role": "mirror_surface",
+   "position": [
+    -6,
+    16,
+    2
+   ],
+   "normal": [
+    0.707,
+    -0.707,
+    0
+   ]
+  },
+  {
+   "id": "galvo.surf",
+   "component_id": "galvo",
+   "role": "mirror_surface",
+   "position": [
+    10,
+    16,
+    2
+   ],
+   "normal": [
+    -0.707,
+    -0.707,
+    0
+   ]
+  },
+  {
+   "id": "lens1.in",
+   "component_id": "lens1",
+   "role": "entry_surface",
+   "position": [
+    10,
+    11.6,
+    2
+   ]
+  },
+  {
+   "id": "lens1.out",
+   "component_id": "lens1",
+   "role": "exit_surface",
+   "position": [
+    10,
+    10.4,
+    2
+   ]
+  },
+  {
+   "id": "cond_in.in",
+   "component_id": "cond_in",
+   "role": "entry_surface",
+   "position": [
+    10,
+    7.8,
+    2
+   ]
+  },
+  {
+   "id": "cond_in.out",
+   "component_id": "cond_in",
+   "role": "exit_surface",
+   "position": [
+    10,
+    6.2,
+    2
+   ]
+  },
+  {
+   "id": "sample.surf",
+   "component_id": "sample",
+   "role": "sample_surface",
+   "position": [
+    10,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "cond_out.in",
+   "component_id": "cond_out",
+   "role": "entry_surface",
+   "position": [
+    10,
+    1.8,
+    2
+   ]
+  },
+  {
+   "id": "cond_out.out",
+   "component_id": "cond_out",
+   "role": "exit_surface",
+   "position": [
+    10,
+    0.2,
+    2
+   ]
+  },
+  {
+   "id": "bs2.top",
+   "component_id": "bs2",
+   "role": "input_port",
+   "position": [
+    10,
+    -4.5,
+    2
+   ]
+  },
+  {
+   "id": "bs2.coat",
+   "component_id": "bs2",
+   "role": "coating_plane",
+   "position": [
+    10,
+    -6,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0
+   ]
+  },
+  {
+   "id": "bs2.left",
+   "component_id": "bs2",
+   "role": "input_port",
+   "position": [
+    8.5,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "bs2.out",
+   "component_id": "bs2",
+   "role": "output_port",
+   "position": [
+    11.5,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "lens3.in",
+   "component_id": "lens3",
+   "role": "entry_surface",
+   "position": [
+    15.4,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "lens3.out",
+   "component_id": "lens3",
+   "role": "exit_surface",
+   "position": [
+    16.6,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "camera.in",
+   "component_id": "camera",
+   "role": "sensor_plane",
+   "position": [
+    19.5,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "mirror3.surf",
+   "component_id": "mirror3",
+   "role": "mirror_surface",
+   "position": [
+    -14,
+    -6,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0
+   ]
+  },
+  {
+   "id": "grating.entry",
+   "component_id": "grating",
+   "role": "entry_face",
+   "position": [
+    -8.6,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "grating.exit",
+   "component_id": "grating",
+   "role": "exit_face",
+   "position": [
+    -7.4,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "lens2.in",
+   "component_id": "lens2",
+   "role": "entry_surface",
+   "position": [
+    -2.6,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "lens2.out",
+   "component_id": "lens2",
+   "role": "exit_surface",
+   "position": [
+    -1.4,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "sf2.in",
+   "component_id": "sf2",
+   "role": "input_port",
+   "position": [
+    2.4,
+    -6,
+    2
+   ]
+  },
+  {
+   "id": "sf2.out",
+   "component_id": "sf2",
+   "role": "output_port",
+   "position": [
+    3.6,
+    -6,
+    2
+   ]
+  }
+ ],
+ "beams": [
+  {
+   "id": "b_in",
+   "wavelength": 660,
+   "from_anchor": "laser.exit",
+   "to_anchor": "bs1.in",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b_s1",
+   "wavelength": 660,
+   "from_anchor": "bs1.out",
+   "to_anchor": "mirror2.surf",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b_s2",
+   "wavelength": 660,
+   "from_anchor": "mirror2.surf",
+   "to_anchor": "mirror1.surf",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b_s3",
+   "wavelength": 660,
+   "from_anchor": "mirror1.surf",
+   "to_anchor": "galvo.surf",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b_s4",
+   "wavelength": 660,
+   "from_anchor": "galvo.surf",
+   "to_anchor": "lens1.in",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b_s5",
+   "wavelength": 660,
+   "from_anchor": "lens1.out",
+   "to_anchor": "cond_in.in",
+   "behavior": "relay"
+  },
+  {
+   "id": "b_s6",
+   "wavelength": 660,
+   "from_anchor": "cond_in.out",
+   "to_anchor": "sample.surf",
+   "behavior": "focus"
+  },
+  {
+   "id": "b_s7",
+   "wavelength": 660,
+   "from_anchor": "sample.surf",
+   "to_anchor": "cond_out.in",
+   "behavior": "collect"
+  },
+  {
+   "id": "b_s8",
+   "wavelength": 660,
+   "from_anchor": "cond_out.out",
+   "to_anchor": "bs2.top",
+   "behavior": "relay"
+  },
+  {
+   "id": "b_s9",
+   "wavelength": 660,
+   "from_anchor": "bs2.coat",
+   "to_anchor": "lens3.in",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b_s10",
+   "wavelength": 660,
+   "from_anchor": "lens3.out",
+   "to_anchor": "camera.in",
+   "behavior": "relay"
+  },
+  {
+   "id": "b_r1",
+   "wavelength": 470,
+   "from_anchor": "bs1.coat",
+   "to_anchor": "mirror3.surf",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b_r2",
+   "wavelength": 470,
+   "from_anchor": "mirror3.surf",
+   "to_anchor": "grating.entry",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b_r3",
+   "wavelength": 470,
+   "from_anchor": "grating.exit",
+   "to_anchor": "lens2.in",
+   "behavior": "relay"
+  },
+  {
+   "id": "b_r4",
+   "wavelength": 470,
+   "from_anchor": "lens2.out",
+   "to_anchor": "sf2.in",
+   "behavior": "relay"
+  },
+  {
+   "id": "b_r5",
+   "wavelength": 470,
+   "from_anchor": "sf2.out",
+   "to_anchor": "bs2.left",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b_r6",
+   "wavelength": 470,
+   "from_anchor": "bs2.out",
+   "to_anchor": "lens3.in",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b_r7",
+   "wavelength": 470,
+   "from_anchor": "lens3.out",
+   "to_anchor": "camera.in",
+   "behavior": "relay"
+  }
+ ],
+ "paths": [
+  {
+   "id": "sample_arm",
+   "segments": [
+    "b_in",
+    "b_s1",
+    "b_s2",
+    "b_s3",
+    "b_s4",
+    "b_s5",
+    "b_s6",
+    "b_s7",
+    "b_s8",
+    "b_s9",
+    "b_s10"
+   ],
+   "physical_notes": "660 nm sample arm: BS1 transmits to a fold train (mirror2->mirror1->2-axis galvo) then down a microscope column lens1->condenser_in->sample(grid)->condenser_out->BS2(reflect)->lens3->camera."
+  },
+  {
+   "id": "reference_arm",
+   "segments": [
+    "b_r1",
+    "b_r2",
+    "b_r3",
+    "b_r4",
+    "b_r5",
+    "b_r6",
+    "b_r7"
+   ],
+   "physical_notes": "470 nm reference arm: BS1 reflects down to mirror3->grating(dispersion)->lens2->spatial filter->BS2(transmit)->lens3->camera. Recombines with the sample arm at BS2; camera records the red+blue interferogram."
+  }
+ ]
+}

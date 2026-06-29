@@ -1,0 +1,1160 @@
+{
+ "components": [
+  {
+   "id": "ti_sapph",
+   "role": "laser",
+   "transform": {
+    "loc": [
+     -34,
+     8,
+     2
+    ]
+   },
+   "anchors": [
+    "ti_sapph.exit"
+   ]
+  },
+  {
+   "id": "M1",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -34,
+     20,
+     2
+    ]
+   },
+   "anchors": [
+    "M1.surf"
+   ]
+  },
+  {
+   "id": "HWP",
+   "role": "waveplate",
+   "transform": {
+    "loc": [
+     -29,
+     20,
+     2
+    ]
+   },
+   "anchors": [
+    "HWP.c"
+   ]
+  },
+  {
+   "id": "PBS",
+   "role": "beam_splitter",
+   "transform": {
+    "loc": [
+     -23,
+     20,
+     2
+    ]
+   },
+   "anchors": [
+    "PBS.coat"
+   ]
+  },
+  {
+   "id": "M8",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     6,
+     20,
+     2
+    ]
+   },
+   "anchors": [
+    "M8.surf"
+   ]
+  },
+  {
+   "id": "conv_lens",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     6,
+     16,
+     2
+    ]
+   },
+   "anchors": [
+    "conv_lens.c"
+   ]
+  },
+  {
+   "id": "antenna",
+   "role": "sample",
+   "transform": {
+    "loc": [
+     6,
+     13,
+     2
+    ]
+   },
+   "anchors": [
+    "antenna.in",
+    "antenna.thz"
+   ]
+  },
+  {
+   "id": "PM1",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     6,
+     8,
+     2
+    ]
+   },
+   "anchors": [
+    "PM1.surf"
+   ]
+  },
+  {
+   "id": "thz_pol1",
+   "role": "filter",
+   "transform": {
+    "loc": [
+     12,
+     8,
+     2
+    ]
+   },
+   "anchors": [
+    "thz_pol1.c"
+   ]
+  },
+  {
+   "id": "M9",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     18,
+     8,
+     2
+    ]
+   },
+   "anchors": [
+    "M9.surf"
+   ]
+  },
+  {
+   "id": "thz_qwp",
+   "role": "waveplate",
+   "transform": {
+    "loc": [
+     18,
+     13,
+     2
+    ]
+   },
+   "anchors": [
+    "thz_qwp.c"
+   ]
+  },
+  {
+   "id": "M10",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     18,
+     18,
+     2
+    ]
+   },
+   "anchors": [
+    "M10.surf"
+   ]
+  },
+  {
+   "id": "M11",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     30,
+     18,
+     2
+    ]
+   },
+   "anchors": [
+    "M11.surf"
+   ]
+  },
+  {
+   "id": "thz_pol2",
+   "role": "filter",
+   "transform": {
+    "loc": [
+     30,
+     8,
+     2
+    ]
+   },
+   "anchors": [
+    "thz_pol2.c"
+   ]
+  },
+  {
+   "id": "PM2",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     30,
+     3,
+     2
+    ]
+   },
+   "anchors": [
+    "PM2.surf"
+   ]
+  },
+  {
+   "id": "sample",
+   "role": "sample",
+   "transform": {
+    "loc": [
+     24,
+     3,
+     2
+    ]
+   },
+   "anchors": [
+    "sample.surf"
+   ]
+  },
+  {
+   "id": "eo_crystal",
+   "role": "sample",
+   "transform": {
+    "loc": [
+     20,
+     3,
+     2
+    ]
+   },
+   "anchors": [
+    "eo_crystal.surf"
+   ]
+  },
+  {
+   "id": "delay_M2",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -23,
+     8,
+     2
+    ]
+   },
+   "anchors": [
+    "delay_M2.surf"
+   ]
+  },
+  {
+   "id": "delay_M3",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -17,
+     8,
+     2
+    ]
+   },
+   "anchors": [
+    "delay_M3.surf"
+   ]
+  },
+  {
+   "id": "M4",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -17,
+     16,
+     2
+    ]
+   },
+   "anchors": [
+    "M4.surf"
+   ]
+  },
+  {
+   "id": "M5",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -8,
+     16,
+     2
+    ]
+   },
+   "anchors": [
+    "M5.surf"
+   ]
+  },
+  {
+   "id": "shutter",
+   "role": "filter",
+   "transform": {
+    "loc": [
+     -8,
+     12,
+     2
+    ]
+   },
+   "anchors": [
+    "shutter.c"
+   ]
+  },
+  {
+   "id": "polarizer",
+   "role": "filter",
+   "transform": {
+    "loc": [
+     -8,
+     9,
+     2
+    ]
+   },
+   "anchors": [
+    "polarizer.c"
+   ]
+  },
+  {
+   "id": "probe_hwp",
+   "role": "waveplate",
+   "transform": {
+    "loc": [
+     -8,
+     6,
+     2
+    ]
+   },
+   "anchors": [
+    "probe_hwp.c"
+   ]
+  },
+  {
+   "id": "BS",
+   "role": "beam_splitter",
+   "transform": {
+    "loc": [
+     -8,
+     3,
+     2
+    ]
+   },
+   "anchors": [
+    "bs.in",
+    "bs.coat",
+    "bs.in2",
+    "bs.out"
+   ]
+  },
+  {
+   "id": "objective",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     8,
+     3,
+     2
+    ]
+   },
+   "anchors": [
+    "objective.c"
+   ]
+  },
+  {
+   "id": "qwp4",
+   "role": "waveplate",
+   "transform": {
+    "loc": [
+     -12,
+     3,
+     2
+    ]
+   },
+   "anchors": [
+    "qwp4.c"
+   ]
+  },
+  {
+   "id": "wollaston",
+   "role": "prism",
+   "transform": {
+    "loc": [
+     -18,
+     3,
+     2
+    ]
+   },
+   "anchors": [
+    "wollaston.c"
+   ]
+  },
+  {
+   "id": "M6",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -24.5,
+     4.5,
+     2
+    ]
+   },
+   "anchors": [
+    "M6.surf"
+   ]
+  },
+  {
+   "id": "M7",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -29.5,
+     1.5,
+     2
+    ]
+   },
+   "anchors": [
+    "M7.surf"
+   ]
+  },
+  {
+   "id": "bal_det",
+   "role": "detector",
+   "transform": {
+    "loc": [
+     -27,
+     10,
+     2
+    ]
+   },
+   "anchors": [
+    "bal_det.p1",
+    "bal_det.p2"
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "ti_sapph.exit",
+   "component_id": "ti_sapph",
+   "role": "exit_port",
+   "position": [
+    -34,
+    11,
+    2
+   ]
+  },
+  {
+   "id": "M1.surf",
+   "component_id": "M1",
+   "role": "mirror_surface",
+   "position": [
+    -34,
+    20,
+    2
+   ],
+   "normal": [
+    0.707,
+    -0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "HWP.c",
+   "component_id": "HWP",
+   "role": "input_port",
+   "position": [
+    -29,
+    20,
+    2
+   ]
+  },
+  {
+   "id": "PBS.coat",
+   "component_id": "PBS",
+   "role": "coating_plane",
+   "position": [
+    -23,
+    20,
+    2
+   ],
+   "normal": [
+    -0.707,
+    -0.707,
+    0
+   ]
+  },
+  {
+   "id": "M8.surf",
+   "component_id": "M8",
+   "role": "mirror_surface",
+   "position": [
+    6,
+    20,
+    2
+   ],
+   "normal": [
+    -0.707,
+    -0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "conv_lens.c",
+   "component_id": "conv_lens",
+   "role": "entry_surface",
+   "position": [
+    6,
+    16,
+    2
+   ]
+  },
+  {
+   "id": "antenna.in",
+   "component_id": "antenna",
+   "role": "input_port",
+   "position": [
+    6,
+    13.7,
+    2
+   ]
+  },
+  {
+   "id": "antenna.thz",
+   "component_id": "antenna",
+   "role": "exit_port",
+   "position": [
+    6,
+    12.3,
+    2
+   ]
+  },
+  {
+   "id": "PM1.surf",
+   "component_id": "PM1",
+   "role": "mirror_surface",
+   "position": [
+    6,
+    8,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "thz_pol1.c",
+   "component_id": "thz_pol1",
+   "role": "input_port",
+   "position": [
+    12,
+    8,
+    2
+   ]
+  },
+  {
+   "id": "M9.surf",
+   "component_id": "M9",
+   "role": "mirror_surface",
+   "position": [
+    18,
+    8,
+    2
+   ],
+   "normal": [
+    -0.707,
+    0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "thz_qwp.c",
+   "component_id": "thz_qwp",
+   "role": "input_port",
+   "position": [
+    18,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "M10.surf",
+   "component_id": "M10",
+   "role": "mirror_surface",
+   "position": [
+    18,
+    18,
+    2
+   ],
+   "normal": [
+    0.707,
+    -0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "M11.surf",
+   "component_id": "M11",
+   "role": "mirror_surface",
+   "position": [
+    30,
+    18,
+    2
+   ],
+   "normal": [
+    -0.707,
+    -0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "thz_pol2.c",
+   "component_id": "thz_pol2",
+   "role": "input_port",
+   "position": [
+    30,
+    8,
+    2
+   ]
+  },
+  {
+   "id": "PM2.surf",
+   "component_id": "PM2",
+   "role": "mirror_surface",
+   "position": [
+    30,
+    3,
+    2
+   ],
+   "normal": [
+    -0.707,
+    0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "sample.surf",
+   "component_id": "sample",
+   "role": "sample_surface",
+   "position": [
+    24,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "eo_crystal.surf",
+   "component_id": "eo_crystal",
+   "role": "sample_surface",
+   "position": [
+    20,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "delay_M2.surf",
+   "component_id": "delay_M2",
+   "role": "mirror_surface",
+   "position": [
+    -23,
+    8,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "delay_M3.surf",
+   "component_id": "delay_M3",
+   "role": "mirror_surface",
+   "position": [
+    -17,
+    8,
+    2
+   ],
+   "normal": [
+    -0.707,
+    0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "M4.surf",
+   "component_id": "M4",
+   "role": "mirror_surface",
+   "position": [
+    -17,
+    16,
+    2
+   ],
+   "normal": [
+    0.707,
+    -0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "M5.surf",
+   "component_id": "M5",
+   "role": "mirror_surface",
+   "position": [
+    -8,
+    16,
+    2
+   ],
+   "normal": [
+    -0.707,
+    -0.707,
+    0.0
+   ]
+  },
+  {
+   "id": "shutter.c",
+   "component_id": "shutter",
+   "role": "input_port",
+   "position": [
+    -8,
+    12,
+    2
+   ]
+  },
+  {
+   "id": "polarizer.c",
+   "component_id": "polarizer",
+   "role": "input_port",
+   "position": [
+    -8,
+    9,
+    2
+   ]
+  },
+  {
+   "id": "probe_hwp.c",
+   "component_id": "probe_hwp",
+   "role": "input_port",
+   "position": [
+    -8,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "bs.in",
+   "component_id": "BS",
+   "role": "input_port",
+   "position": [
+    -8,
+    4.2,
+    2
+   ]
+  },
+  {
+   "id": "bs.coat",
+   "component_id": "BS",
+   "role": "coating_plane",
+   "position": [
+    -8,
+    3,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0
+   ]
+  },
+  {
+   "id": "bs.in2",
+   "component_id": "BS",
+   "role": "input_port",
+   "position": [
+    -6.8,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "bs.out",
+   "component_id": "BS",
+   "role": "output_port",
+   "position": [
+    -9.2,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "objective.c",
+   "component_id": "objective",
+   "role": "entry_surface",
+   "position": [
+    8,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "qwp4.c",
+   "component_id": "qwp4",
+   "role": "input_port",
+   "position": [
+    -12,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "wollaston.c",
+   "component_id": "wollaston",
+   "role": "entry_face",
+   "position": [
+    -18,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "M6.surf",
+   "component_id": "M6",
+   "role": "mirror_surface",
+   "position": [
+    -24.5,
+    4.5,
+    2
+   ],
+   "normal": [
+    0.783,
+    0.623,
+    0.0
+   ]
+  },
+  {
+   "id": "M7.surf",
+   "component_id": "M7",
+   "role": "mirror_surface",
+   "position": [
+    -29.5,
+    1.5,
+    2
+   ],
+   "normal": [
+    0.66,
+    0.751,
+    0.0
+   ]
+  },
+  {
+   "id": "bal_det.p1",
+   "component_id": "bal_det",
+   "role": "input_port",
+   "position": [
+    -24.5,
+    9,
+    2
+   ]
+  },
+  {
+   "id": "bal_det.p2",
+   "component_id": "bal_det",
+   "role": "input_port",
+   "position": [
+    -29.5,
+    9,
+    2
+   ]
+  }
+ ],
+ "beams": [
+  {
+   "id": "b1",
+   "wavelength": "false-color:800",
+   "from_anchor": "ti_sapph.exit",
+   "to_anchor": "M1.surf",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b2",
+   "wavelength": "false-color:800",
+   "from_anchor": "M1.surf",
+   "to_anchor": "HWP.c",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b3",
+   "wavelength": "false-color:800",
+   "from_anchor": "HWP.c",
+   "to_anchor": "PBS.coat",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b4",
+   "wavelength": "false-color:800",
+   "from_anchor": "PBS.coat",
+   "to_anchor": "M8.surf",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b5",
+   "wavelength": "false-color:800",
+   "from_anchor": "M8.surf",
+   "to_anchor": "conv_lens.c",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b6",
+   "wavelength": "false-color:800",
+   "from_anchor": "conv_lens.c",
+   "to_anchor": "antenna.in",
+   "behavior": "focus"
+  },
+  {
+   "id": "b7",
+   "wavelength": "false-color:THz",
+   "from_anchor": "antenna.thz",
+   "to_anchor": "PM1.surf",
+   "behavior": "emit"
+  },
+  {
+   "id": "b8",
+   "wavelength": "false-color:THz",
+   "from_anchor": "PM1.surf",
+   "to_anchor": "thz_pol1.c",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b9",
+   "wavelength": "false-color:THz",
+   "from_anchor": "thz_pol1.c",
+   "to_anchor": "M9.surf",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b10",
+   "wavelength": "false-color:THz",
+   "from_anchor": "M9.surf",
+   "to_anchor": "thz_qwp.c",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b11",
+   "wavelength": "false-color:THz",
+   "from_anchor": "thz_qwp.c",
+   "to_anchor": "M10.surf",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b12",
+   "wavelength": "false-color:THz",
+   "from_anchor": "M10.surf",
+   "to_anchor": "M11.surf",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b13",
+   "wavelength": "false-color:THz",
+   "from_anchor": "M11.surf",
+   "to_anchor": "thz_pol2.c",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b14",
+   "wavelength": "false-color:THz",
+   "from_anchor": "thz_pol2.c",
+   "to_anchor": "PM2.surf",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b15",
+   "wavelength": "false-color:THz",
+   "from_anchor": "PM2.surf",
+   "to_anchor": "sample.surf",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b16",
+   "wavelength": "false-color:THz",
+   "from_anchor": "sample.surf",
+   "to_anchor": "eo_crystal.surf",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b17",
+   "wavelength": "false-color:800",
+   "from_anchor": "PBS.coat",
+   "to_anchor": "delay_M2.surf",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b18",
+   "wavelength": "false-color:800",
+   "from_anchor": "delay_M2.surf",
+   "to_anchor": "delay_M3.surf",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b19",
+   "wavelength": "false-color:800",
+   "from_anchor": "delay_M3.surf",
+   "to_anchor": "M4.surf",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b20",
+   "wavelength": "false-color:800",
+   "from_anchor": "M4.surf",
+   "to_anchor": "M5.surf",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b21",
+   "wavelength": "false-color:800",
+   "from_anchor": "M5.surf",
+   "to_anchor": "shutter.c",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b22",
+   "wavelength": "false-color:800",
+   "from_anchor": "shutter.c",
+   "to_anchor": "polarizer.c",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b23",
+   "wavelength": "false-color:800",
+   "from_anchor": "polarizer.c",
+   "to_anchor": "probe_hwp.c",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b24",
+   "wavelength": "false-color:800",
+   "from_anchor": "probe_hwp.c",
+   "to_anchor": "bs.in",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b25",
+   "wavelength": "false-color:800",
+   "from_anchor": "bs.coat",
+   "to_anchor": "objective.c",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b26",
+   "wavelength": "false-color:800",
+   "from_anchor": "objective.c",
+   "to_anchor": "eo_crystal.surf",
+   "behavior": "focus"
+  },
+  {
+   "id": "b27",
+   "wavelength": "false-color:800",
+   "from_anchor": "eo_crystal.surf",
+   "to_anchor": "bs.in2",
+   "behavior": "collect"
+  },
+  {
+   "id": "b28",
+   "wavelength": "false-color:800",
+   "from_anchor": "bs.out",
+   "to_anchor": "qwp4.c",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b29",
+   "wavelength": "false-color:800",
+   "from_anchor": "qwp4.c",
+   "to_anchor": "wollaston.c",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b30",
+   "wavelength": "false-color:800",
+   "from_anchor": "wollaston.c",
+   "to_anchor": "M6.surf",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b31",
+   "wavelength": "false-color:800",
+   "from_anchor": "wollaston.c",
+   "to_anchor": "M7.surf",
+   "behavior": "transmit"
+  },
+  {
+   "id": "b32",
+   "wavelength": "false-color:800",
+   "from_anchor": "M6.surf",
+   "to_anchor": "bal_det.p1",
+   "behavior": "reflect"
+  },
+  {
+   "id": "b33",
+   "wavelength": "false-color:800",
+   "from_anchor": "M7.surf",
+   "to_anchor": "bal_det.p2",
+   "behavior": "reflect"
+  }
+ ],
+ "paths": [
+  {
+   "id": "generation",
+   "segments": [
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6",
+    "b7",
+    "b8",
+    "b9",
+    "b10",
+    "b11",
+    "b12",
+    "b13",
+    "b14",
+    "b15",
+    "b16"
+   ],
+   "physical_notes": "800 nm NIR (false-color ORANGE) pumps a photoconductive antenna via PBS-transmit + Convex Lens; emitted THz (false-color BLUE, far-IR invisible) is collimated by PM1, conditioned by THz polarizers + a THz quarter-wave prism (M9/M10 fold), relayed by M11 and focused by PM2 through the sample onto the EO crystal."
+  },
+  {
+   "id": "probe",
+   "segments": [
+    "b17",
+    "b18",
+    "b19",
+    "b20",
+    "b21",
+    "b22",
+    "b23",
+    "b24",
+    "b25",
+    "b26",
+    "b27",
+    "b28",
+    "b29",
+    "b30",
+    "b31",
+    "b32",
+    "b33"
+   ],
+   "physical_notes": "800 nm NIR (false-color ORANGE) probe: PBS-reflect -> Delay Stage retroreflector (M2/M3) -> M4/M5 -> shutter/polarizer/probe-HWP -> BS -> microscope objective -> EO crystal (overlaps THz). The reflected probe returns through BS -> lambda/4 -> Wollaston prism (splits two polarizations) -> M6/M7 -> balanced detector (electro-optic sampling of the THz field)."
+  }
+ ]
+}

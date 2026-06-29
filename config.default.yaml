@@ -1,0 +1,12 @@
+---
+# Default configuration template.
+# Copy this file to config.local.yaml for local overrides.
+# config.local.yaml must not be committed.
+
+local_repo_path: ~/MLMI-HUST/blender-optical-figure
+git_level: beginner
+
+# Optional local executable/library overrides.
+# Use config.local.yaml or environment variables for machine-specific paths.
+blender_exe_env: BLENDER_EXE
+optical_components_pack_env: OPTICAL_COMPONENTS_PACK

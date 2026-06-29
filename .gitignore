@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Blender backups / temp
+*.blend1
+*.blend2
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Local personalization
+config.local.yaml
+*.local.yaml
+.env
+
+# Generated outputs
+deliverables/
+renders/
+outputs/
+*.log
+*.tmp

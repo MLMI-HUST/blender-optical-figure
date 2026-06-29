@@ -1,0 +1,527 @@
+{
+ "components": [
+  {
+   "id": "laser",
+   "role": "laser",
+   "transform": {
+    "loc": [
+     -24,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "laser.exit"
+   ]
+  },
+  {
+   "id": "crystal",
+   "role": "sample",
+   "transform": {
+    "loc": [
+     -15,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "crystal.in",
+    "crystal.out"
+   ]
+  },
+  {
+   "id": "lens",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     -11,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "lens.in",
+    "lens.out"
+   ]
+  },
+  {
+   "id": "bluecube",
+   "role": "beam_splitter",
+   "transform": {
+    "loc": [
+     -4,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "blue.negX",
+    "blue.coat",
+    "blue.posX"
+   ]
+  },
+  {
+   "id": "prism",
+   "role": "prism",
+   "transform": {
+    "loc": [
+     3,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "prism.entry",
+    "prism.exit"
+   ]
+  },
+  {
+   "id": "magenta",
+   "role": "filter",
+   "transform": {
+    "loc": [
+     10,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "mag.in",
+    "mag.out"
+   ]
+  },
+  {
+   "id": "greencam",
+   "role": "camera",
+   "transform": {
+    "loc": [
+     16,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "greencam.sensor"
+   ]
+  },
+  {
+   "id": "bsplate",
+   "role": "beam_splitter",
+   "transform": {
+    "loc": [
+     -4,
+     10,
+     2
+    ]
+   },
+   "anchors": [
+    "bsp.coat"
+   ]
+  },
+  {
+   "id": "mirror",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     -4,
+     16,
+     2
+    ]
+   },
+   "anchors": [
+    "mirror.surf"
+   ]
+  },
+  {
+   "id": "waveplate",
+   "role": "waveplate",
+   "transform": {
+    "loc": [
+     -11,
+     16,
+     2
+    ]
+   },
+   "anchors": [
+    "wp.in",
+    "wp.out"
+   ]
+  },
+  {
+   "id": "detector",
+   "role": "detector",
+   "transform": {
+    "loc": [
+     -18,
+     16,
+     2
+    ]
+   },
+   "anchors": [
+    "det.in"
+   ]
+  },
+  {
+   "id": "yellow",
+   "role": "filter",
+   "transform": {
+    "loc": [
+     4,
+     10,
+     2
+    ]
+   },
+   "anchors": [
+    "yel.in",
+    "yel.out"
+   ]
+  },
+  {
+   "id": "topcam",
+   "role": "camera",
+   "transform": {
+    "loc": [
+     11,
+     10,
+     2
+    ]
+   },
+   "anchors": [
+    "topcam.sensor"
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "laser.exit",
+   "component_id": "laser",
+   "role": "exit_port",
+   "position": [
+    -21,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "crystal.in",
+   "component_id": "crystal",
+   "role": "input_port",
+   "position": [
+    -15.6,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "crystal.out",
+   "component_id": "crystal",
+   "role": "output_port",
+   "position": [
+    -14.4,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "lens.in",
+   "component_id": "lens",
+   "role": "entry_surface",
+   "position": [
+    -11.6,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "lens.out",
+   "component_id": "lens",
+   "role": "exit_surface",
+   "position": [
+    -10.4,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "blue.negX",
+   "component_id": "bluecube",
+   "role": "input_port",
+   "position": [
+    -5.5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "blue.coat",
+   "component_id": "bluecube",
+   "role": "coating_plane",
+   "position": [
+    -4,
+    0,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0
+   ]
+  },
+  {
+   "id": "blue.posX",
+   "component_id": "bluecube",
+   "role": "output_port",
+   "position": [
+    -2.5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "prism.entry",
+   "component_id": "prism",
+   "role": "entry_face",
+   "position": [
+    1.5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "prism.exit",
+   "component_id": "prism",
+   "role": "exit_face",
+   "position": [
+    4.5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "mag.in",
+   "component_id": "magenta",
+   "role": "input_port",
+   "position": [
+    9.9,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "mag.out",
+   "component_id": "magenta",
+   "role": "output_port",
+   "position": [
+    10.1,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "greencam.sensor",
+   "component_id": "greencam",
+   "role": "sensor_plane",
+   "position": [
+    14.5,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "bsp.coat",
+   "component_id": "bsplate",
+   "role": "coating_plane",
+   "position": [
+    -4,
+    10,
+    2
+   ],
+   "normal": [
+    0.707,
+    -0.707,
+    0
+   ]
+  },
+  {
+   "id": "mirror.surf",
+   "component_id": "mirror",
+   "role": "mirror_surface",
+   "position": [
+    -4,
+    16,
+    2
+   ],
+   "normal": [
+    -0.707,
+    -0.707,
+    0
+   ]
+  },
+  {
+   "id": "wp.in",
+   "component_id": "waveplate",
+   "role": "input_port",
+   "position": [
+    -10.7,
+    16,
+    2
+   ]
+  },
+  {
+   "id": "wp.out",
+   "component_id": "waveplate",
+   "role": "output_port",
+   "position": [
+    -11.3,
+    16,
+    2
+   ]
+  },
+  {
+   "id": "det.in",
+   "component_id": "detector",
+   "role": "input_port",
+   "position": [
+    -17.8,
+    16,
+    2
+   ]
+  },
+  {
+   "id": "yel.in",
+   "component_id": "yellow",
+   "role": "input_port",
+   "position": [
+    3.5,
+    10,
+    2
+   ]
+  },
+  {
+   "id": "yel.out",
+   "component_id": "yellow",
+   "role": "output_port",
+   "position": [
+    4.5,
+    10,
+    2
+   ]
+  },
+  {
+   "id": "topcam.sensor",
+   "component_id": "topcam",
+   "role": "sensor_plane",
+   "position": [
+    9.5,
+    10,
+    2
+   ]
+  }
+ ],
+ "beams": [
+  {
+   "id": "red",
+   "wavelength": 633,
+   "from_anchor": "laser.exit",
+   "to_anchor": "crystal.in",
+   "behavior": "transmit"
+  },
+  {
+   "id": "g1",
+   "wavelength": 532,
+   "from_anchor": "crystal.out",
+   "to_anchor": "lens.in",
+   "behavior": "transmit"
+  },
+  {
+   "id": "g2",
+   "wavelength": 532,
+   "from_anchor": "lens.out",
+   "to_anchor": "blue.negX",
+   "behavior": "transmit"
+  },
+  {
+   "id": "g_prism",
+   "wavelength": 532,
+   "from_anchor": "blue.posX",
+   "to_anchor": "prism.entry",
+   "behavior": "transmit"
+  },
+  {
+   "id": "g_mag",
+   "wavelength": 532,
+   "from_anchor": "prism.exit",
+   "to_anchor": "mag.in",
+   "behavior": "relay"
+  },
+  {
+   "id": "g_cam",
+   "wavelength": 532,
+   "from_anchor": "mag.out",
+   "to_anchor": "greencam.sensor",
+   "behavior": "relay"
+  },
+  {
+   "id": "g_up",
+   "wavelength": 532,
+   "from_anchor": "blue.coat",
+   "to_anchor": "bsp.coat",
+   "behavior": "reflect"
+  },
+  {
+   "id": "a_mir",
+   "wavelength": 532,
+   "from_anchor": "bsp.coat",
+   "to_anchor": "mirror.surf",
+   "behavior": "relay"
+  },
+  {
+   "id": "a_det1",
+   "wavelength": 532,
+   "from_anchor": "mirror.surf",
+   "to_anchor": "wp.in",
+   "behavior": "reflect"
+  },
+  {
+   "id": "a_det2",
+   "wavelength": 532,
+   "from_anchor": "wp.out",
+   "to_anchor": "det.in",
+   "behavior": "relay"
+  },
+  {
+   "id": "a_cam",
+   "wavelength": 532,
+   "from_anchor": "bsp.coat",
+   "to_anchor": "yel.in",
+   "behavior": "reflect"
+  },
+  {
+   "id": "a_cam2",
+   "wavelength": 532,
+   "from_anchor": "yel.out",
+   "to_anchor": "topcam.sensor",
+   "behavior": "relay"
+  }
+ ],
+ "paths": [
+  {
+   "id": "shg",
+   "segments": [
+    "red",
+    "g1",
+    "g2",
+    "g_prism",
+    "g_mag",
+    "g_cam",
+    "g_up",
+    "a_mir",
+    "a_det1",
+    "a_det2",
+    "a_cam",
+    "a_cam2"
+   ],
+   "physical_notes": "Red 633 fundamental -> SHG green 532 at crystal; blue cube + plate BS network to two cameras + detector. All visible (no IR)."
+  }
+ ]
+}

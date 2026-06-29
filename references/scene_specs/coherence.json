@@ -1,0 +1,659 @@
+{
+ "components": [
+  {
+   "id": "src",
+   "role": "laser",
+   "transform": {
+    "loc": [
+     -23,
+     13,
+     2
+    ]
+   },
+   "anchors": [
+    "src.exit"
+   ]
+  },
+  {
+   "id": "lensE",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     -6.3,
+     13,
+     2
+    ]
+   },
+   "anchors": [
+    "lensE.in",
+    "lensE.out"
+   ]
+  },
+  {
+   "id": "bs",
+   "role": "beam_splitter",
+   "transform": {
+    "loc": [
+     0,
+     13,
+     2
+    ]
+   },
+   "anchors": [
+    "bs.negX",
+    "bs.coat",
+    "bs.negY",
+    "bs.posX"
+   ]
+  },
+  {
+   "id": "obj",
+   "role": "objective",
+   "transform": {
+    "loc": [
+     0,
+     6,
+     2
+    ]
+   },
+   "anchors": [
+    "obj.pupil",
+    "obj.nose",
+    "obj.focus"
+   ]
+  },
+  {
+   "id": "sample",
+   "role": "sample",
+   "transform": {
+    "loc": [
+     0,
+     0,
+     2
+    ]
+   },
+   "anchors": [
+    "sample.surf"
+   ]
+  },
+  {
+   "id": "filter",
+   "role": "filter",
+   "transform": {
+    "loc": [
+     7,
+     13,
+     2
+    ]
+   },
+   "anchors": [
+    "filter.in",
+    "filter.out"
+   ]
+  },
+  {
+   "id": "lens2",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     13.2,
+     13,
+     2
+    ]
+   },
+   "anchors": [
+    "lens2.in",
+    "lens2.out"
+   ]
+  },
+  {
+   "id": "lens3",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     19.2,
+     13,
+     2
+    ]
+   },
+   "anchors": [
+    "lens3.in",
+    "lens3.out"
+   ]
+  },
+  {
+   "id": "bs2",
+   "role": "beam_splitter",
+   "transform": {
+    "loc": [
+     26,
+     13,
+     2
+    ]
+   },
+   "anchors": [
+    "bs2.negX",
+    "bs2.coat",
+    "bs2.posX"
+   ]
+  },
+  {
+   "id": "mirror",
+   "role": "mirror",
+   "transform": {
+    "loc": [
+     34,
+     13,
+     2
+    ]
+   },
+   "anchors": [
+    "mirror.surf"
+   ]
+  },
+  {
+   "id": "prism",
+   "role": "prism",
+   "transform": {
+    "loc": [
+     26,
+     5,
+     2
+    ]
+   },
+   "anchors": [
+    "prism.entry",
+    "prism.reflect",
+    "prism.exit"
+   ]
+  },
+  {
+   "id": "lens4",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     26,
+     20,
+     2
+    ]
+   },
+   "anchors": [
+    "lens4.in",
+    "lens4.out"
+   ]
+  },
+  {
+   "id": "lens5",
+   "role": "lens",
+   "transform": {
+    "loc": [
+     26,
+     25,
+     2
+    ]
+   },
+   "anchors": [
+    "lens5.in",
+    "lens5.out"
+   ]
+  },
+  {
+   "id": "ccd",
+   "role": "camera",
+   "transform": {
+    "loc": [
+     26,
+     28,
+     2
+    ]
+   },
+   "anchors": [
+    "ccd.sensor"
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "src.exit",
+   "component_id": "src",
+   "role": "exit_port",
+   "position": [
+    -21,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "lensE.in",
+   "component_id": "lensE",
+   "role": "entry_surface",
+   "position": [
+    -7,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "lensE.out",
+   "component_id": "lensE",
+   "role": "exit_surface",
+   "position": [
+    -5.6,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "bs.negX",
+   "component_id": "bs",
+   "role": "input_port",
+   "position": [
+    -1.95,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "bs.coat",
+   "component_id": "bs",
+   "role": "coating_plane",
+   "position": [
+    0,
+    13,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0
+   ]
+  },
+  {
+   "id": "bs.negY",
+   "component_id": "bs",
+   "role": "output_port",
+   "position": [
+    0,
+    11,
+    2
+   ]
+  },
+  {
+   "id": "bs.posX",
+   "component_id": "bs",
+   "role": "output_port",
+   "position": [
+    1.95,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "obj.pupil",
+   "component_id": "obj",
+   "role": "entrance_pupil",
+   "position": [
+    0,
+    7.5,
+    2
+   ]
+  },
+  {
+   "id": "obj.nose",
+   "component_id": "obj",
+   "role": "objective_nose",
+   "position": [
+    0,
+    4.5,
+    2
+   ]
+  },
+  {
+   "id": "obj.focus",
+   "component_id": "obj",
+   "role": "sample_focus",
+   "position": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "sample.surf",
+   "component_id": "sample",
+   "role": "sample_surface",
+   "position": [
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "filter.in",
+   "component_id": "filter",
+   "role": "input_port",
+   "position": [
+    6.9,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "filter.out",
+   "component_id": "filter",
+   "role": "output_port",
+   "position": [
+    7.1,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "lens2.in",
+   "component_id": "lens2",
+   "role": "entry_surface",
+   "position": [
+    12.6,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "lens2.out",
+   "component_id": "lens2",
+   "role": "exit_surface",
+   "position": [
+    13.8,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "lens3.in",
+   "component_id": "lens3",
+   "role": "entry_surface",
+   "position": [
+    18.6,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "lens3.out",
+   "component_id": "lens3",
+   "role": "exit_surface",
+   "position": [
+    19.8,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "bs2.negX",
+   "component_id": "bs2",
+   "role": "input_port",
+   "position": [
+    24,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "bs2.coat",
+   "component_id": "bs2",
+   "role": "coating_plane",
+   "position": [
+    26,
+    13,
+    2
+   ],
+   "normal": [
+    0.707,
+    0.707,
+    0
+   ]
+  },
+  {
+   "id": "bs2.posX",
+   "component_id": "bs2",
+   "role": "output_port",
+   "position": [
+    28,
+    13,
+    2
+   ]
+  },
+  {
+   "id": "mirror.surf",
+   "component_id": "mirror",
+   "role": "mirror_surface",
+   "position": [
+    33.8,
+    13,
+    2
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "prism.entry",
+   "component_id": "prism",
+   "role": "entry_face",
+   "position": [
+    26,
+    6.5,
+    2
+   ]
+  },
+  {
+   "id": "prism.reflect",
+   "component_id": "prism",
+   "role": "reflective_face",
+   "position": [
+    26,
+    5,
+    2
+   ]
+  },
+  {
+   "id": "prism.exit",
+   "component_id": "prism",
+   "role": "exit_face",
+   "position": [
+    26,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "lens4.in",
+   "component_id": "lens4",
+   "role": "entry_surface",
+   "position": [
+    26,
+    19.4,
+    2
+   ]
+  },
+  {
+   "id": "lens4.out",
+   "component_id": "lens4",
+   "role": "exit_surface",
+   "position": [
+    26,
+    20.6,
+    2
+   ]
+  },
+  {
+   "id": "lens5.in",
+   "component_id": "lens5",
+   "role": "entry_surface",
+   "position": [
+    26,
+    24.4,
+    2
+   ]
+  },
+  {
+   "id": "lens5.out",
+   "component_id": "lens5",
+   "role": "exit_surface",
+   "position": [
+    26,
+    25.6,
+    2
+   ]
+  },
+  {
+   "id": "ccd.sensor",
+   "component_id": "ccd",
+   "role": "sensor_plane",
+   "position": [
+    26,
+    26.4,
+    2
+   ]
+  }
+ ],
+ "beams": [
+  {
+   "id": "exc1",
+   "wavelength": 532,
+   "from_anchor": "src.exit",
+   "to_anchor": "lensE.in",
+   "behavior": "transmit"
+  },
+  {
+   "id": "exc2",
+   "wavelength": 532,
+   "from_anchor": "lensE.out",
+   "to_anchor": "bs.negX",
+   "behavior": "transmit"
+  },
+  {
+   "id": "inc",
+   "wavelength": 532,
+   "from_anchor": "bs.coat",
+   "to_anchor": "obj.pupil",
+   "behavior": "reflect"
+  },
+  {
+   "id": "inc_focus",
+   "wavelength": 532,
+   "from_anchor": "obj.nose",
+   "to_anchor": "obj.focus",
+   "behavior": "focus"
+  },
+  {
+   "id": "emit",
+   "wavelength": 532,
+   "from_anchor": "obj.focus",
+   "to_anchor": "obj.nose",
+   "behavior": "collect"
+  },
+  {
+   "id": "em_up",
+   "wavelength": 532,
+   "from_anchor": "obj.pupil",
+   "to_anchor": "bs.negY",
+   "behavior": "collect"
+  },
+  {
+   "id": "em_x",
+   "wavelength": 532,
+   "from_anchor": "bs.posX",
+   "to_anchor": "filter.in",
+   "behavior": "transmit"
+  },
+  {
+   "id": "em_f2",
+   "wavelength": 532,
+   "from_anchor": "filter.out",
+   "to_anchor": "lens2.in",
+   "behavior": "relay"
+  },
+  {
+   "id": "em_focus",
+   "wavelength": 532,
+   "from_anchor": "lens2.out",
+   "to_anchor": "lens3.in",
+   "behavior": "relay"
+  },
+  {
+   "id": "em_bs2",
+   "wavelength": 532,
+   "from_anchor": "lens3.out",
+   "to_anchor": "bs2.negX",
+   "behavior": "relay"
+  },
+  {
+   "id": "ref_out",
+   "wavelength": 532,
+   "from_anchor": "bs2.posX",
+   "to_anchor": "mirror.surf",
+   "behavior": "transmit"
+  },
+  {
+   "id": "ref_back",
+   "wavelength": 532,
+   "from_anchor": "mirror.surf",
+   "to_anchor": "bs2.posX",
+   "behavior": "reflect"
+  },
+  {
+   "id": "prism_arm",
+   "wavelength": 532,
+   "from_anchor": "bs2.coat",
+   "to_anchor": "prism.entry",
+   "behavior": "reflect"
+  },
+  {
+   "id": "vert1",
+   "wavelength": 532,
+   "from_anchor": "bs2.coat",
+   "to_anchor": "lens4.in",
+   "behavior": "relay"
+  },
+  {
+   "id": "vert_focus",
+   "wavelength": 532,
+   "from_anchor": "lens4.out",
+   "to_anchor": "lens5.in",
+   "behavior": "relay"
+  },
+  {
+   "id": "vert_ccd",
+   "wavelength": 532,
+   "from_anchor": "lens5.out",
+   "to_anchor": "ccd.sensor",
+   "behavior": "relay"
+  }
+ ],
+ "paths": [
+  {
+   "id": "coherence",
+   "segments": [
+    "exc1",
+    "exc2",
+    "inc",
+    "emit",
+    "em_up",
+    "em_x",
+    "em_f2",
+    "em_focus",
+    "em_bs2",
+    "ref_out",
+    "ref_back",
+    "prism_arm",
+    "vert1",
+    "vert_focus",
+    "vert_ccd"
+   ],
+   "physical_notes": "532 nm; BS2 interferometer (mirror reference + prism arm) recombined into a vertical imaging relay onto the CCD sensor plane."
+  }
+ ]
+}
